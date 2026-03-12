@@ -88,7 +88,7 @@ export default function AboutPage() {
               icon: Leaf,
             },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/smiling-business-owner-her-nursery-standing-holding-hands-two-pots-with-red-white-flowers-greenhouse_158595-7117.jpg"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AQ3abHj7nJoV9DleXcQnubKTBh/uploaded-1773345054315-0t9ktkdm.jpg"
           imagePosition="right"
           textboxLayout="default"
           useInvertedBackground={false}

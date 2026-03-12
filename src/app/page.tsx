@@ -164,7 +164,7 @@ export default function HomePage() {
       <div id="nav" data-section="nav">
         <NavbarStyleCentered
           navItems={navItems}
-          brandName="Landzilla LLC"
+          brandName="Landzilla"
           button={{ text: "Get a Free Quote", href: "/quote" }}
         />
       </div>

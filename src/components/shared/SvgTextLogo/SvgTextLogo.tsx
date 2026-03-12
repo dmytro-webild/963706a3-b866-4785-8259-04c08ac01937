@@ -6,7 +6,7 @@ interface SvgTextLogoProps {
   fontSize?: number;
   fontWeight?: string | number;
   fill?: string;
-  dominantBaseline?: 'auto' | 'text-bottom' | 'alphabetic' | 'ideographic' | 'middle' | 'central' | 'mathematical' | 'hanging';
+  dominantBaseline?: 'auto' | 'use-script' | 'no-change' | 'reset-size' | 'alphabetic' | 'ideographic' | 'middle' | 'central' | 'mathematical' | 'hanging' | 'text-before-edge' | 'text-after-edge';
 }
 
 export default function SvgTextLogo({

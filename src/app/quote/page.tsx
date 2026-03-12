@@ -102,7 +102,7 @@ export default function QuotePage() {
           navItems={navItems}
           button={{
             text: "Get a Free Quote",            href: "/quote"}}
-          brandName="Landzilla LLC"
+          brandName="Landzilla"
         />
       </div>
 
